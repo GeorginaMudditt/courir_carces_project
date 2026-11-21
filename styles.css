@@ -257,6 +257,14 @@ button:focus-visible,
   transition: var(--transition);
 }
 
+/* Team portraits keep one shape on every screen. A shorter box on
+   phones was cropping the tops of heads. */
+.members .card-img-top {
+  aspect-ratio: 6 / 5;
+  height: auto;
+  object-position: center 18%;
+}
+
 .card:hover .card-img-top {
   transform: scale(1.05);
 }
@@ -601,32 +609,20 @@ button:focus-visible,
   text-align: center;
 }
 /* Notre Equipe CSS */
-/* Team member photo positioning adjustments */
-#eliane,
-#delphine-d,
-#claire,
-#rodolph,
-#florence,
-#georges-c,
-#phillipe-s {
+/* A few portraits need the frame aimed a little lower so the face
+   stays inside the shared 6/5 crop. */
+#anais {
+  object-position: center 42%;
+}
+
+#delphine-d {
   object-position: center 8%;
 }
 
-#audrey {
-  object-fit: cover;
-  object-position: center 75%;
-}
-
-#anais {
-  object-position: center 60%;
-}
-
-#valerie-d {
-  object-position: center center;
-}
-
+#audrey,
+#valerie-d,
 #murielle {
-  object-position: center 50%;
+  object-position: center center;
 }
 
 /* Nos Parcours CSS */
@@ -1087,6 +1083,10 @@ html {
   
   .card-img-top {
     height: 200px;
+  }
+
+  .members .card-img-top {
+    height: auto;
   }
   
   .card-text {
