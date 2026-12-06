@@ -630,6 +630,10 @@ button:focus-visible,
 }
 
 .members #michele {
+  object-position: center 20%;
+}
+
+.members #thomas-r {
   object-position: center top;
 }
 
