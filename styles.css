@@ -625,6 +625,14 @@ button:focus-visible,
   object-position: center center;
 }
 
+.members #philippe-so {
+  object-position: center top;
+}
+
+.members #michele {
+  object-position: center top;
+}
+
 /* Nos Parcours CSS */
 
 .parcours img {
